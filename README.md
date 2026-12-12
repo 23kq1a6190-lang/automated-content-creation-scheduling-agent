@@ -81,3 +81,4 @@ Replace `YOUR-USERNAME`. Verify `.env` is not staged or committed. Never publish
 ## Important: real social media publishing
 
 The included `publisher.py` is intentionally a **demo adapter**. It updates the local database to `published_demo`; it does not upload to Reddit, Instagram, Facebook, LinkedIn, YouTube, or X. Real publishing requires each platform's official API, app registration/review where applicable, granted permissions, and secure access tokens. Do not automate account login with stored passwords or bypass platform restrictions.
+# automated-content-creation-scheduling-agent
